@@ -5,7 +5,6 @@ import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.CheckBox
 import android.widget.EditText
-import android.widget.RadioButton
 import android.widget.RadioGroup
 import android.widget.Spinner
 import android.widget.Toast
@@ -63,9 +62,8 @@ class Tp08Activity : AppCompatActivity() {
                 Toast.makeText(this, "Choisir une modalité et accepter les conditions", Toast.LENGTH_LONG).show()
                 return@setOnClickListener
             }
-            val choix = findViewById<RadioButton>(modalite.checkedRadioButtonId).text
             AlertDialog.Builder(this).setTitle("Inscription validée")
-                .setMessage("$n\n$e\n$t\n${spinner.selectedItem} — $choix")
+                .setMessage("$n — ${spinner.selectedItem}\n$t")
                 .setPositiveButton("OK", null).show()
         }
     }

@@ -18,7 +18,7 @@
 
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Carte étudiante"
+        android:text="@string/carte_titre"
         android:textSize="22sp"
         android:gravity="center"
         android:layout_marginTop="16dp" />
@@ -26,15 +26,21 @@
         android:id="@+id/nom_etudiant"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nom"
+        android:text="@string/nom"
         android:gravity="center"
         android:textSize="28sp"
         android:textStyle="bold" />
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="CI 2 — ISMAGI"
+        android:text="@string/filiere"
         android:gravity="center"
         android:textSize="18sp" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/email"
+        android:gravity="center"
+        android:textSize="16sp" />
 
 </LinearLayout>

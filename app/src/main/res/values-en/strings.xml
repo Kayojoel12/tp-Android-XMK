@@ -3,4 +3,9 @@
     <string name="nom_etudiant">Salma Alami</string>
     <string name="filiere_etudiant">CI 2 — ISMAGI</string>
     <string name="action_modifier">Edit</string>
+    <string name="app_name">tp_log</string>
+    <string name="carte_titre">Student card</string>
+    <string name="nom">Name</string>
+    <string name="filiere">CI 2 — ISMAGI</string>
+    <string name="email">salma@exemple.ma</string>
 </resources>

@@ -6,6 +6,11 @@
     android:orientation="vertical"
     android:padding="24dp"
     android:gravity="center">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progression"
+        android:textSize="24sp"/>
     <com.example.tp_log.ProgressView
         android:id="@+id/progressView"
         android:layout_width="220dp"

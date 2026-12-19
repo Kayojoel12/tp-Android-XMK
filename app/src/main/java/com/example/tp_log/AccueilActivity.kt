@@ -33,45 +33,5 @@ class AccueilActivity : AppCompatActivity() {
             val intent = Intent(this, Tp05Activity::class.java)
             startActivity(intent)
         }
-
-        findViewById<Button>(R.id.btnTp07).setOnClickListener {
-            val intent = Intent(this, Tp07Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp08).setOnClickListener {
-            val intent = Intent(this, Tp08Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp09).setOnClickListener {
-            val intent = Intent(this, Tp09Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp10).setOnClickListener {
-            val intent = Intent(this, Tp10Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp11).setOnClickListener {
-            val intent = Intent(this, Tp11Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp12).setOnClickListener {
-            val intent = Intent(this, Tp12Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp13).setOnClickListener {
-            val intent = Intent(this, Tp13Activity::class.java)
-            startActivity(intent)
-        }
-
-        findViewById<Button>(R.id.btnTp14).setOnClickListener {
-            val intent = Intent(this, Tp14Activity::class.java)
-            startActivity(intent)
-        }
     }
 }

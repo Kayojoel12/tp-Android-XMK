@@ -44,4 +44,52 @@
         android:layout_height="wrap_content"
         android:text="TP05" />
 
+    <Button
+        android:id="@+id/btnTp07"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP07" />
+
+    <Button
+        android:id="@+id/btnTp08"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP08" />
+
+    <Button
+        android:id="@+id/btnTp09"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP09" />
+
+    <Button
+        android:id="@+id/btnTp10"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP10" />
+
+    <Button
+        android:id="@+id/btnTp11"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP11" />
+
+    <Button
+        android:id="@+id/btnTp12"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP12" />
+
+    <Button
+        android:id="@+id/btnTp13"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP13" />
+
+    <Button
+        android:id="@+id/btnTp14"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TP14" />
+
 </LinearLayout>

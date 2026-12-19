@@ -12,6 +12,7 @@
         android:textSize="24sp"
         android:textStyle="bold"/>
     <EditText
+        android:autofillHints="name"
         android:id="@+id/editNom"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -19,6 +20,7 @@
         android:inputType="text"
         android:layout_marginTop="8dp"/>
     <EditText
+        android:importantForAutofill="no"
         android:id="@+id/editFiliere"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

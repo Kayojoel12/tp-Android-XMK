@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ismagi_blue">#2F6FB5</color>
-    <color name="card_background">#1C2733</color>
-    <color name="card_text">#E8F0FA</color>
+    <color name="card_background">#2B2930</color>
+    <color name="card_text">#E6E0E9</color>
 </resources>

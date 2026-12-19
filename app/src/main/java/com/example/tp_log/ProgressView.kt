@@ -26,16 +26,11 @@ class ProgressView(context: Context, attrs: AttributeSet?) : View(context, attrs
         val radius = (min(width, height) / 2f - stroke).coerceAtLeast(0f)
         paint.color = Color.LTGRAY
         paint.style = Paint.Style.STROKE
-        paint.strokeWidth = 12f
+        paint.strokeWidth = stroke
         canvas.drawCircle(cx, cy, radius, paint)
 
-        // Couleur selon le seuil : rouge < 30 %, orange < 70 %, bleu ensuite, vert à 100 %
-        val couleur = when {
-            progression >= 100 -> Color.rgb(22, 128, 61)
-            progression >= 70 -> Color.rgb(6, 73, 140)
-            progression >= 30 -> Color.rgb(217, 119, 6)
-            else -> Color.rgb(200, 30, 30)
-        }
+        // Bleu de la maquette ; bonus : vert lorsque le seuil de 100 % est atteint
+        val couleur = if (progression >= 100) Color.rgb(22, 128, 61) else Color.rgb(6, 73, 140)
         paint.color = couleur
         canvas.drawArc(cx-radius, cy-radius, cx+radius, cy+radius,
             -90f, 360f * progression / 100f, false, paint)

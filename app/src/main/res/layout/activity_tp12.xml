@@ -17,8 +17,8 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         app:cardBackgroundColor="@color/card_background"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="2dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
         app:strokeWidth="0dp">
         <LinearLayout
             android:layout_width="match_parent"
@@ -34,13 +34,13 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="@string/nom_etudiant"
-                android:textColor="@color/card_text"
+                android:textColor="?android:attr/textColorSecondary"
                 android:textSize="18sp"/>
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="@string/filiere_etudiant"
-                android:textColor="@color/card_text"/>
+                android:textColor="?android:attr/textColorSecondary"/>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
     <com.google.android.material.button.MaterialButton
@@ -48,7 +48,5 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/action_modifier"
-        app:backgroundTint="@color/ismagi_blue"
-        android:textColor="#FFFFFF"
         android:layout_marginTop="12dp"/>
 </LinearLayout>

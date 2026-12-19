@@ -1,5 +1,6 @@
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,6 +10,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="center"
         android:text="Progression"
         android:textSize="24sp"/>
     <com.example.tp_log.ProgressView
@@ -16,17 +18,18 @@
         android:layout_width="220dp"
         android:layout_height="220dp"
         android:layout_gravity="center"
-        android:contentDescription="Progression : 0 %" />
+        android:layout_marginTop="8dp"
+        android:contentDescription="Progression : 0 %"/>
     <Button
         android:id="@+id/btnAugmenter"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Augmenter de 10 %"
-        android:layout_marginTop="8dp" />
+        android:layout_marginTop="8dp"/>
     <Button
         android:id="@+id/btnReinitialiser"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Réinitialiser"
-        android:layout_marginTop="8dp" />
+        android:layout_marginTop="8dp"/>
 </LinearLayout>

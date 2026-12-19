@@ -4,8 +4,8 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="16dp"
-    android:layout_marginBottom="8dp"
-    android:background="#E4F0EB">
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_ligne">
     <TextView
         android:id="@+id/txtNom"
         android:layout_width="match_parent"

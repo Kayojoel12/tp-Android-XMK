@@ -14,60 +14,96 @@
             android:layout_height="wrap_content"
             android:text="Inscription"
             android:textSize="24sp"
-            android:textStyle="bold" />
-        <EditText
-        android:autofillHints="name"
-            android:id="@+id/editNom"
+            android:textStyle="bold"/>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Nom complet"
-            android:inputType="text"
-            android:layout_marginTop="8dp" />
-        <EditText
-        android:autofillHints="emailAddress"
-            android:id="@+id/editEmail"
+            android:layout_marginTop="8dp"
+            android:hint="Nom">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editNom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName"
+                android:autofillHints="name"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="E-mail"
-            android:inputType="textEmailAddress"
-            android:layout_marginTop="8dp" />
-        <EditText
-        android:autofillHints="phone"
-            android:id="@+id/editTelephone"
+            android:layout_marginTop="8dp"
+            android:hint="E-mail">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:autofillHints="emailAddress"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Téléphone"
-            android:inputType="phone"
-            android:layout_marginTop="8dp" />
-        <Spinner
-            android:id="@+id/spinnerFiliere"
+            android:layout_marginTop="8dp"
+            android:hint="Téléphone">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTelephone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="phone"
+                android:autofillHints="phone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <FrameLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp">
+            <Spinner
+                android:id="@+id/spinnerFiliere"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_champ"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="0dp"
+                android:background="?android:attr/colorBackground"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="Filière"
+                android:textSize="12sp"/>
+        </FrameLayout>
         <RadioGroup
             android:id="@+id/radioModalite"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
             <RadioButton
                 android:id="@+id/radioPresentiel"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Présentiel" />
+                android:text="Présentiel"/>
             <RadioButton
                 android:id="@+id/radioDistance"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="À distance" />
+                android:text="À distance"/>
         </RadioGroup>
         <CheckBox
             android:id="@+id/checkConditions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="J’accepte les conditions" />
+            android:text="J’accepte les conditions"/>
         <Button
             android:id="@+id/btnValider"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Valider"
-            android:layout_marginTop="8dp" />
+            android:layout_marginTop="8dp"/>
     </LinearLayout>
 </ScrollView>

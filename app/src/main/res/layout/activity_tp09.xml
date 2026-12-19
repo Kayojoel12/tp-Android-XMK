@@ -1,5 +1,6 @@
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -11,22 +12,32 @@
         android:text="Profil étudiant"
         android:textSize="24sp"
         android:textStyle="bold"/>
-    <EditText
-        android:autofillHints="name"
-        android:id="@+id/editNom"
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Nom"
-        android:inputType="text"
-        android:layout_marginTop="8dp"/>
-    <EditText
-        android:importantForAutofill="no"
-        android:id="@+id/editFiliere"
+        android:layout_marginTop="8dp"
+        android:hint="Nom">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            android:autofillHints="name"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Filière"
-        android:inputType="text"
-        android:layout_marginTop="8dp"/>
+        android:layout_marginTop="8dp"
+        android:hint="Filière">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editFiliere"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:importantForAutofill="no"/>
+    </com.google.android.material.textfield.TextInputLayout>
     <Button
         android:id="@+id/btnOuvrir"
         android:layout_width="match_parent"

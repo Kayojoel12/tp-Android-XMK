@@ -6,9 +6,16 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Profil"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
         app:cardBackgroundColor="@color/card_background"
         app:cardCornerRadius="16dp"
         app:cardElevation="2dp"
@@ -34,14 +41,14 @@
                 android:layout_height="wrap_content"
                 android:text="@string/filiere_etudiant"
                 android:textColor="@color/card_text"/>
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnModifier"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/action_modifier"
-                app:backgroundTint="@color/ismagi_blue"
-                android:textColor="#FFFFFF"
-                android:layout_marginTop="12dp"/>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnModifier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/action_modifier"
+        app:backgroundTint="@color/ismagi_blue"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp"/>
 </LinearLayout>

@@ -43,19 +43,20 @@ class Tp08Activity : AppCompatActivity() {
         val modalite = findViewById<RadioGroup>(R.id.radioModalite)
         val conditions = findViewById<CheckBox>(R.id.checkConditions)
         findViewById<Button>(R.id.btnValider).setOnClickListener {
+            erreur(nom, null); erreur(email, null); erreur(telephone, null)
             val n = nom.text.toString().trim()
             val e = email.text.toString().trim()
             if (n.isBlank()) {
-                nom.error = "Nom obligatoire"
+                erreur(nom, "Nom obligatoire")
                 return@setOnClickListener
             }
             if (!android.util.Patterns.EMAIL_ADDRESS.matcher(e).matches()) {
-                email.error = "E-mail invalide"
+                erreur(email, "Adresse e-mail invalide")
                 return@setOnClickListener
             }
             val t = telephone.text.toString().replace(" ", "")
             if (!Regex("^0[5-7][0-9]{8}$").matches(t)) {
-                telephone.error = "Téléphone invalide (ex. 0612345678)"
+                erreur(telephone, "Téléphone invalide (ex. 0612345678)")
                 return@setOnClickListener
             }
             if (modalite.checkedRadioButtonId == -1 || !conditions.isChecked) {
@@ -67,5 +68,11 @@ class Tp08Activity : AppCompatActivity() {
                 .setMessage("$n\n$e\n$t\n${spinner.selectedItem} — $choix")
                 .setPositiveButton("OK", null).show()
         }
+    }
+
+    // Affiche le message sous le champ encadré, comme sur la maquette
+    private fun erreur(champ: EditText, message: String?) {
+        val cadre = champ.parent?.parent as? com.google.android.material.textfield.TextInputLayout
+        if (cadre != null) cadre.error = message else champ.error = message
     }
 }

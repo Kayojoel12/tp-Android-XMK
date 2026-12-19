@@ -31,7 +31,7 @@ class ProduitAdapter(private val onClick: (Produit) -> Unit)
     override fun onBindViewHolder(holder: ProduitHolder, position: Int) {
         val produit = getItem(position)
         holder.nom.text = produit.nom
-        holder.prix.text = "${produit.prix} DH"
+        holder.prix.text = "${produit.prix.toInt()} DH"
         holder.itemView.setOnClickListener {
             onClick(produit)
         }

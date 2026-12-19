@@ -14,6 +14,7 @@ class ProgressView(context: Context, attrs: AttributeSet?) : View(context, attrs
     var progression = 0
         set(value) {
             field = value.coerceIn(0, 100)
+            contentDescription = "Progression : $field %"
             invalidate()
         }
 

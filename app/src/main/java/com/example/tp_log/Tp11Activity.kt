@@ -31,8 +31,7 @@ class Tp11Activity : AppCompatActivity() {
         val produits = listOf(
             Produit(1, "Clavier", 150.0),
             Produit(2, "Souris", 80.0),
-            Produit(3, "Écran", 1200.0),
-            Produit(4, "Casque", 200.0)
+            Produit(3, "Écran", 1200.0)
         )
         val recycler = findViewById<RecyclerView>(R.id.produitsView)
         recycler.layoutManager = GridLayoutManager(this, 2)

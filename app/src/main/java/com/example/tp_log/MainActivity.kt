@@ -6,12 +6,14 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
+    private fun nomComplet(prenom: String, nom: String) = "$prenom $nom"
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        var nom = findViewById<TextView>(R.id.nom_etudiant)
-        nom.text="salma"
-
+        val txtNom = findViewById<TextView>(R.id.txtNom)
+        txtNom.text = nomComplet("Salma", "Alami")
+        android.util.Log.d("TP04", "Carte affichée")
     }
 }
